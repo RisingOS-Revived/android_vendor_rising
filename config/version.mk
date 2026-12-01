@@ -62,6 +62,5 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.rising.device=$(CURRENT_DEVICE) \
     ro.rising.storage?=$(RISING_STORAGE) \
     ro.rising.ram?=$(RISING_RAM) \
-    ro.rising.battery?=$(RISING_BATTERY) \
     ro.rising.battery_capacity?=$(RISING_BATTERY_CAPACITY) \
     ro.rising.display_resolution?=$(RISING_DISPLAY)
