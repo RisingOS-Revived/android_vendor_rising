@@ -17,7 +17,8 @@ PRODUCT_PACKAGES += \
     AxQuickLook \
     AxSandbox \
     AppDataBackup \
-    LunarisLockStyles
+    LunarisLockStyles \
+    Krypton
 
 ifneq ($(WITH_GMS),true)
 PRODUCT_PACKAGES += \
